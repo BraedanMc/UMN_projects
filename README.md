@@ -42,8 +42,15 @@ This repository is a record (in the works!) of the bioinformatics projects I've 
 
 ### [Kaylee Schwertfeger](https://ondemand.msi.umn.edu/pun/sys/dashboard/files/fs/projects/standard/schwertf/shared/)
 
+
+- **[scRNA-seq of Macrophage subpopulations with targeted KOs](https://github.com/umn-msi-lmnp/schwertf_bmcc_FGFR1_ATAC)**  
+  *scRNA-seq project*  
+  [Analysis Output](https://ondemand.msi.umn.edu/pun/sys/dashboard/files/fs/projects/standard/schwertf/shared/users/bmcc)
+  Publication: [LYVE-1–expressing Macrophages Modulate the Hyaluronan-containing Extracellular Matrix in the Mammary Stroma and Contribute to Mammary Tumor Growth](https://aacrjournals.org/cancerrescommun/article/4/5/1380/745561/LYVE-1-expressing-Macrophages-Modulate-the)
+
+
 - **[FGFR1 ATAC-seq Analysis with Kaylee Schwertfeger: FGFR1 ATAC-seq Analysis](https://github.com/umn-msi-lmnp/schwertf_bmcc_FGFR1_ATAC)**  
-  *ATAC-seq analysis project*  
+  *ATAC-seq project*  
   [Analysis Output](https://ondemand.msi.umn.edu/pun/sys/dashboard/files/fs/projects/standard/schwertf/shared/ris/schwertf_bmcc_FGFR1_ATAC)
   Migration Date: 2024-10-27
 
